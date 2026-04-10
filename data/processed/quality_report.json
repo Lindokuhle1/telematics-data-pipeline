@@ -1,0 +1,14 @@
+{
+  "raw_records": 10000000,
+  "processed_records": 16,
+  "dropped_records": 9999984,
+  "duplicate_candidates_in_raw": 0,
+  "devices_in_processed": 16,
+  "missing_values_after_cleaning": {
+    "latitude": 1,
+    "longitude": 1,
+    "speed_kph": 2,
+    "odometer_km": 2,
+    "temperature_c": 1
+  }
+}

@@ -1,0 +1,291 @@
+2026-04-07 11:17:09 | INFO | src.logging_utils | Logging initialized. Writing logs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\logs\pipeline.log
+2026-04-07 11:17:09 | INFO | src.pipeline | Pipeline started | input=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\raw\sample_telematics.jsonl output_dir=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed report=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-07 11:17:09 | INFO | src.pipeline | Loaded raw feed | records=6 columns=['deviceId', 'ts', 'lat', 'lon', 'speed', 'odometer', 'fuel', 'temp', 'battery_voltage', 'pack_current']
+2026-04-07 11:17:09 | INFO | src.pipeline | Normalized columns | records=6
+2026-04-07 11:17:09 | INFO | src.pipeline | Cleaned records | records=6
+2026-04-07 11:17:09 | INFO | src.pipeline | Enriched records | records=6
+2026-04-07 11:17:09 | INFO | src.pipeline | Built device summary | devices=3
+2026-04-07 11:17:09 | INFO | src.pipeline | Saved processed outputs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed
+2026-04-07 11:17:09 | INFO | src.pipeline | Saved quality report to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-07 11:17:09 | INFO | src.pipeline | Pipeline completed successfully | processed_records=6
+2026-04-07 11:17:09 | INFO | src.logging_utils | Pipeline completed successfully
+2026-04-07 11:17:09 | INFO | src.logging_utils | Run summary: {'raw_records': 6, 'processed_records': 6, 'dropped_records': 0, 'duplicate_candidates_in_raw': 0, 'devices_in_processed': 3, 'missing_values_after_cleaning': {'latitude': 0, 'longitude': 0, 'speed_kph': 0, 'odometer_km': 0, 'fuel_level_pct': 0, 'temperature_c': 0}}
+2026-04-07 11:18:51 | INFO | src.logging_utils | Logging initialized. Writing logs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\logs\pipeline.log
+2026-04-07 11:18:51 | INFO | src.pipeline | Pipeline started | input=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\raw\sample_telematics.jsonl output_dir=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed report=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-07 11:18:51 | INFO | src.pipeline | Loaded raw feed | records=6 columns=['deviceId', 'ts', 'lat', 'lon', 'speed', 'odometer', 'fuel', 'temp', 'battery_voltage', 'pack_current']
+2026-04-07 11:18:51 | INFO | src.pipeline | Normalized columns | records=6
+2026-04-07 11:18:51 | INFO | src.pipeline | Cleaned records | records=6
+2026-04-07 11:18:51 | INFO | src.pipeline | Enriched records | records=6
+2026-04-07 11:18:51 | INFO | src.pipeline | Built device summary | devices=3
+2026-04-07 11:18:51 | INFO | src.pipeline | Saved processed outputs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed
+2026-04-07 11:18:51 | INFO | src.pipeline | Saved quality report to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-07 11:18:51 | INFO | src.pipeline | Pipeline completed successfully | processed_records=6
+2026-04-07 11:18:51 | INFO | src.logging_utils | Pipeline completed successfully
+2026-04-07 11:18:51 | INFO | src.logging_utils | Run summary: {'raw_records': 6, 'processed_records': 6, 'dropped_records': 0, 'duplicate_candidates_in_raw': 0, 'devices_in_processed': 3, 'missing_values_after_cleaning': {'latitude': 0, 'longitude': 0, 'speed_kph': 0, 'odometer_km': 0, 'fuel_level_pct': 0, 'temperature_c': 0}}
+2026-04-07 11:29:01 | INFO | src.logging_utils | Logging initialized. Writing logs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\logs\pipeline.log
+2026-04-07 11:29:01 | INFO | src.pipeline | Pipeline started | input=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\raw\sample_telematics.jsonl output_dir=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed report=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-07 11:29:01 | INFO | src.pipeline | Loaded raw feed | records=6 columns=['deviceId', 'ts', 'lat', 'lon', 'speed', 'odometer', 'temp', 'battery_voltage', 'pack_current']
+2026-04-07 11:29:01 | INFO | src.pipeline | Normalized columns | records=6
+2026-04-07 11:29:01 | INFO | src.pipeline | Cleaned records | records=6
+2026-04-07 11:29:01 | INFO | src.pipeline | Enriched records | records=6
+2026-04-07 11:29:01 | INFO | src.pipeline | Built device summary | devices=3
+2026-04-07 11:29:01 | INFO | src.pipeline | Saved processed outputs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed
+2026-04-07 11:29:01 | INFO | src.pipeline | Saved quality report to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-07 11:29:01 | INFO | src.pipeline | Pipeline completed successfully | processed_records=6
+2026-04-07 11:29:01 | INFO | src.logging_utils | Pipeline completed successfully
+2026-04-07 11:29:01 | INFO | src.logging_utils | Run summary: {'raw_records': 6, 'processed_records': 6, 'dropped_records': 0, 'duplicate_candidates_in_raw': 0, 'devices_in_processed': 3, 'missing_values_after_cleaning': {'latitude': 0, 'longitude': 0, 'speed_kph': 0, 'odometer_km': 0, 'temperature_c': 0}}
+2026-04-07 11:33:28 | INFO | src.logging_utils | Logging initialized. Writing logs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\logs\pipeline.log
+2026-04-07 11:33:28 | INFO | src.pipeline | Pipeline started | input=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\raw\sample_telematics.jsonl output_dir=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed report=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-07 11:33:28 | INFO | src.pipeline | Loaded raw feed | records=11000 columns=['deviceId', 'ts', 'lat', 'lon', 'speed', 'odometer', 'temp', 'battery_voltage', 'pack_current']
+2026-04-07 11:33:28 | INFO | src.pipeline | Normalized columns | records=11000
+2026-04-07 11:33:28 | INFO | src.pipeline | Cleaned records | records=10000
+2026-04-07 11:33:28 | INFO | src.pipeline | Enriched records | records=10000
+2026-04-07 11:33:29 | INFO | src.pipeline | Built device summary | devices=200
+2026-04-07 11:33:29 | INFO | src.pipeline | Saved processed outputs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed
+2026-04-07 11:33:29 | INFO | src.pipeline | Saved quality report to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-07 11:33:29 | INFO | src.pipeline | Pipeline completed successfully | processed_records=10000
+2026-04-07 11:33:29 | INFO | src.logging_utils | Pipeline completed successfully
+2026-04-07 11:33:29 | INFO | src.logging_utils | Run summary: {'raw_records': 11000, 'processed_records': 10000, 'dropped_records': 1000, 'duplicate_candidates_in_raw': 0, 'devices_in_processed': 200, 'missing_values_after_cleaning': {'latitude': 0, 'longitude': 0, 'speed_kph': 0, 'odometer_km': 0, 'temperature_c': 0}}
+2026-04-07 13:58:29 | INFO | src.logging_utils | Logging initialized. Writing logs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\logs\pipeline.log
+2026-04-07 13:58:29 | INFO | src.pipeline | Pipeline started | input=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\raw\sample_telematics.jsonl output_dir=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed report=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-07 13:58:29 | INFO | src.pipeline | Loaded raw feed | records=11000 columns=['deviceId', 'ts', 'lat', 'lon', 'speed', 'odometer', 'temp', 'battery_voltage', 'pack_current']
+2026-04-07 13:58:29 | INFO | src.pipeline | Normalized columns | records=11000
+2026-04-07 13:58:29 | INFO | src.pipeline | Cleaned records | records=10000
+2026-04-07 13:58:29 | INFO | src.pipeline | Enriched records | records=10000
+2026-04-07 13:58:29 | INFO | src.pipeline | Built device summary | devices=200
+2026-04-07 13:58:30 | INFO | src.pipeline | Saved processed outputs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed
+2026-04-07 13:58:30 | INFO | src.pipeline | Saved quality report to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-07 13:58:30 | INFO | src.pipeline | Pipeline completed successfully | processed_records=10000
+2026-04-07 13:58:30 | INFO | src.logging_utils | Pipeline completed successfully
+2026-04-07 13:58:30 | INFO | src.logging_utils | Run summary: {'raw_records': 11000, 'processed_records': 10000, 'dropped_records': 1000, 'duplicate_candidates_in_raw': 0, 'devices_in_processed': 200, 'missing_values_after_cleaning': {'latitude': 0, 'longitude': 0, 'speed_kph': 0, 'odometer_km': 0, 'temperature_c': 0}}
+2026-04-07 15:31:21 | INFO | src.logging_utils | Logging initialized. Writing logs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\logs\pipeline.log
+2026-04-07 15:31:21 | INFO | src.pipeline | Pipeline started | input=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\raw\sample_telematics.jsonl output_dir=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed report=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-07 15:31:22 | INFO | src.pipeline | Loaded raw feed | records=11000 columns=['deviceId', 'ts', 'lat', 'lon', 'speed', 'odometer', 'temp', 'battery_voltage', 'pack_current']
+2026-04-07 15:31:22 | INFO | src.pipeline | Normalized columns | records=11000
+2026-04-07 15:31:22 | INFO | src.pipeline | Cleaned records | records=10000
+2026-04-07 15:31:22 | INFO | src.pipeline | Enriched records | records=10000
+2026-04-07 15:31:22 | INFO | src.pipeline | Built device summary | devices=200
+2026-04-07 15:31:22 | INFO | src.pipeline | Saved processed outputs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed
+2026-04-07 15:31:22 | INFO | src.pipeline | Saved quality report to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-07 15:31:22 | INFO | src.pipeline | Pipeline completed successfully | processed_records=10000
+2026-04-07 15:31:22 | INFO | src.logging_utils | One-time pipeline run completed
+2026-04-07 15:31:22 | INFO | src.logging_utils | Run summary: {'raw_records': 11000, 'processed_records': 10000, 'dropped_records': 1000, 'duplicate_candidates_in_raw': 0, 'devices_in_processed': 200, 'missing_values_after_cleaning': {'latitude': 0, 'longitude': 0, 'speed_kph': 0, 'odometer_km': 0, 'temperature_c': 0}}
+2026-04-07 15:31:42 | INFO | src.logging_utils | Logging initialized. Writing logs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\logs\pipeline.log
+2026-04-07 15:31:42 | INFO | src.pipeline | Pipeline started | input=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\raw\sample_telematics.jsonl output_dir=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed report=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-07 15:31:42 | INFO | src.pipeline | Loaded raw feed | records=11000 columns=['deviceId', 'ts', 'lat', 'lon', 'speed', 'odometer', 'temp', 'battery_voltage', 'pack_current']
+2026-04-07 15:31:42 | INFO | src.pipeline | Normalized columns | records=11000
+2026-04-07 15:31:42 | INFO | src.pipeline | Cleaned records | records=10000
+2026-04-07 15:31:43 | INFO | src.pipeline | Enriched records | records=10000
+2026-04-07 15:31:43 | INFO | src.pipeline | Built device summary | devices=200
+2026-04-07 15:31:43 | INFO | src.pipeline | Saved processed outputs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed
+2026-04-07 15:31:43 | INFO | src.pipeline | Saved quality report to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-07 15:31:43 | INFO | src.pipeline | Pipeline completed successfully | processed_records=10000
+2026-04-07 15:31:43 | INFO | src.logging_utils | Pipeline completed successfully
+2026-04-07 15:31:43 | INFO | src.logging_utils | Run summary: {'raw_records': 11000, 'processed_records': 10000, 'dropped_records': 1000, 'duplicate_candidates_in_raw': 0, 'devices_in_processed': 200, 'missing_values_after_cleaning': {'latitude': 0, 'longitude': 0, 'speed_kph': 0, 'odometer_km': 0, 'temperature_c': 0}}
+2026-04-08 07:41:29 | INFO | src.logging_utils | Logging initialized. Writing logs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\logs\pipeline.log
+2026-04-08 07:41:29 | INFO | src.pipeline | Pipeline started | input=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\raw\sample_telematics.jsonl output_dir=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed report=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-08 07:41:29 | INFO | src.pipeline | Loaded raw feed | records=11000 columns=['deviceId', 'ts', 'lat', 'lon', 'speed', 'odometer', 'temp', 'battery_voltage', 'pack_current']
+2026-04-08 07:41:29 | INFO | src.pipeline | Normalized columns | records=11000
+2026-04-08 07:41:29 | INFO | src.pipeline | Cleaned records | records=10000
+2026-04-08 07:41:29 | INFO | src.pipeline | Enriched records | records=10000
+2026-04-08 07:41:29 | INFO | src.pipeline | Built device summary | devices=200
+2026-04-08 07:41:30 | INFO | src.pipeline | Saved processed outputs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed
+2026-04-08 07:41:30 | INFO | src.pipeline | Saved quality report to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-08 07:41:30 | INFO | src.pipeline | Pipeline completed successfully | processed_records=10000
+2026-04-08 07:41:30 | INFO | src.logging_utils | Pipeline completed successfully
+2026-04-08 07:41:30 | INFO | src.logging_utils | Run summary: {'raw_records': 11000, 'processed_records': 10000, 'dropped_records': 1000, 'duplicate_candidates_in_raw': 0, 'devices_in_processed': 200, 'missing_values_after_cleaning': {'latitude': 0, 'longitude': 0, 'speed_kph': 0, 'odometer_km': 0, 'temperature_c': 0}}
+2026-04-08 07:45:03 | INFO | src.logging_utils | Logging initialized. Writing logs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\logs\pipeline.log
+2026-04-08 07:45:03 | INFO | src.pipeline | Pipeline started | input=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\raw\sample_telematics.jsonl output_dir=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed report=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-08 07:45:03 | INFO | src.pipeline | Loaded raw feed | records=11000 columns=['deviceId', 'ts', 'lat', 'lon', 'speed', 'odometer', 'temp', 'battery_voltage', 'pack_current']
+2026-04-08 07:45:03 | INFO | src.pipeline | Normalized columns | records=11000
+2026-04-08 07:45:03 | INFO | src.pipeline | Cleaned records | records=9999
+2026-04-08 07:45:03 | INFO | src.pipeline | Enriched records | records=9999
+2026-04-08 07:45:03 | INFO | src.pipeline | Built device summary | devices=200
+2026-04-08 07:45:03 | INFO | src.pipeline | Saved processed outputs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed
+2026-04-08 07:45:03 | INFO | src.pipeline | Saved quality report to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-08 07:45:03 | INFO | src.pipeline | Pipeline completed successfully | processed_records=9999
+2026-04-08 07:45:03 | INFO | src.logging_utils | Pipeline completed successfully
+2026-04-08 07:45:03 | INFO | src.logging_utils | Run summary: {'raw_records': 11000, 'processed_records': 9999, 'dropped_records': 1001, 'duplicate_candidates_in_raw': 0, 'devices_in_processed': 200, 'missing_values_after_cleaning': {'latitude': 0, 'longitude': 0, 'speed_kph': 0, 'odometer_km': 0, 'temperature_c': 0}}
+2026-04-08 07:52:01 | INFO | src.logging_utils | Logging initialized. Writing logs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\logs\pipeline.log
+2026-04-08 07:52:01 | INFO | src.pipeline | Pipeline started | input=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\raw\sample_telematics.jsonl output_dir=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed report=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-08 07:52:01 | INFO | src.pipeline | Loaded raw feed | records=11000 columns=['deviceId', 'ts', 'lat', 'lon', 'speed', 'odometer', 'temp', 'battery_voltage', 'pack_current']
+2026-04-08 07:52:01 | INFO | src.pipeline | Normalized columns | records=11000
+2026-04-08 07:52:01 | INFO | src.pipeline | Cleaned records | records=9999
+2026-04-08 07:52:01 | INFO | src.pipeline | Enriched records | records=9999
+2026-04-08 07:52:01 | INFO | src.pipeline | Built device summary | devices=200
+2026-04-08 07:52:02 | INFO | src.pipeline | Saved processed outputs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed
+2026-04-08 07:52:02 | INFO | src.pipeline | Saved quality report to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-08 07:52:02 | INFO | src.pipeline | Pipeline completed successfully | processed_records=9999
+2026-04-08 07:52:02 | INFO | src.logging_utils | Pipeline completed successfully
+2026-04-08 07:52:02 | INFO | src.logging_utils | Run summary: {'raw_records': 11000, 'processed_records': 9999, 'dropped_records': 1001, 'duplicate_candidates_in_raw': 0, 'devices_in_processed': 200, 'missing_values_after_cleaning': {'latitude': 0, 'longitude': 0, 'speed_kph': 0, 'odometer_km': 0, 'temperature_c': 0}}
+2026-04-08 07:56:58 | INFO | src.logging_utils | Logging initialized. Writing logs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\logs\pipeline.log
+2026-04-08 07:56:58 | INFO | src.pipeline | Pipeline started | input=data output_dir=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed report=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-08 07:57:25 | INFO | src.logging_utils | Logging initialized. Writing logs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\logs\pipeline.log
+2026-04-08 07:57:25 | INFO | src.pipeline | Pipeline started | input=data\raw\sample_telematics.jsonl output_dir=data\processed report=data\processed\quality_report.json
+2026-04-08 07:57:25 | INFO | src.pipeline | Loaded raw feed | records=11000 columns=['deviceId', 'ts', 'lat', 'lon', 'speed', 'odometer', 'temp', 'battery_voltage', 'pack_current']
+2026-04-08 07:57:25 | INFO | src.pipeline | Normalized columns | records=11000
+2026-04-08 07:57:25 | INFO | src.pipeline | Cleaned records | records=9999
+2026-04-08 07:57:25 | INFO | src.pipeline | Enriched records | records=9999
+2026-04-08 07:57:25 | INFO | src.pipeline | Built device summary | devices=200
+2026-04-08 07:57:26 | INFO | src.pipeline | Saved processed outputs to data\processed
+2026-04-08 07:57:26 | INFO | src.pipeline | Saved quality report to data\processed\quality_report.json
+2026-04-08 07:57:26 | INFO | src.pipeline | Pipeline completed successfully | processed_records=9999
+2026-04-08 07:57:26 | INFO | src.logging_utils | Pipeline completed successfully
+2026-04-08 07:57:26 | INFO | src.logging_utils | Run summary: {'raw_records': 11000, 'processed_records': 9999, 'dropped_records': 1001, 'duplicate_candidates_in_raw': 0, 'devices_in_processed': 200, 'missing_values_after_cleaning': {'latitude': 0, 'longitude': 0, 'speed_kph': 0, 'odometer_km': 0, 'temperature_c': 0}}
+2026-04-08 07:57:58 | INFO | src.logging_utils | Logging initialized. Writing logs to data\logs\pipeline.log
+2026-04-08 07:57:58 | INFO | src.pipeline | Pipeline started | input=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\raw\sample_telematics.jsonl output_dir=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed report=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-08 07:57:59 | INFO | src.pipeline | Loaded raw feed | records=11000 columns=['deviceId', 'ts', 'lat', 'lon', 'speed', 'odometer', 'temp', 'battery_voltage', 'pack_current']
+2026-04-08 07:57:59 | INFO | src.pipeline | Normalized columns | records=11000
+2026-04-08 07:57:59 | INFO | src.pipeline | Cleaned records | records=9999
+2026-04-08 07:57:59 | INFO | src.pipeline | Enriched records | records=9999
+2026-04-08 07:57:59 | INFO | src.pipeline | Built device summary | devices=200
+2026-04-08 07:57:59 | INFO | src.pipeline | Saved processed outputs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed
+2026-04-08 07:57:59 | INFO | src.pipeline | Saved quality report to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-08 07:57:59 | INFO | src.pipeline | Pipeline completed successfully | processed_records=9999
+2026-04-08 07:57:59 | INFO | src.logging_utils | Pipeline completed successfully
+2026-04-08 07:57:59 | INFO | src.logging_utils | Run summary: {'raw_records': 11000, 'processed_records': 9999, 'dropped_records': 1001, 'duplicate_candidates_in_raw': 0, 'devices_in_processed': 200, 'missing_values_after_cleaning': {'latitude': 0, 'longitude': 0, 'speed_kph': 0, 'odometer_km': 0, 'temperature_c': 0}}
+2026-04-08 08:09:51 | INFO | src.logging_utils | Logging initialized. Writing logs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\logs\pipeline.log
+2026-04-08 08:09:51 | INFO | src.pipeline | Pipeline started | input=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\raw\sample_telematics.jsonl output_dir=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed report=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-08 08:09:51 | INFO | src.pipeline | Loaded raw feed | records=11000 columns=['deviceId', 'ts', 'lat', 'lon', 'speed', 'odometer', 'temp', 'battery_voltage', 'pack_current']
+2026-04-08 08:09:51 | INFO | src.pipeline | Normalized columns | records=11000
+2026-04-08 08:09:51 | INFO | src.pipeline | Cleaned records | records=9999
+2026-04-08 08:09:52 | INFO | src.pipeline | Enriched records | records=9999
+2026-04-08 08:09:52 | INFO | src.pipeline | Built device summary | devices=200
+2026-04-08 08:09:52 | INFO | src.pipeline | Saved processed outputs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed
+2026-04-08 08:09:52 | INFO | src.pipeline | Saved quality report to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-08 08:09:52 | INFO | src.pipeline | Pipeline completed successfully | processed_records=9999
+2026-04-08 08:09:52 | INFO | src.logging_utils | One-time pipeline run completed
+2026-04-08 08:09:52 | INFO | src.logging_utils | Run summary: {'raw_records': 11000, 'processed_records': 9999, 'dropped_records': 1001, 'duplicate_candidates_in_raw': 0, 'devices_in_processed': 200, 'missing_values_after_cleaning': {'latitude': 0, 'longitude': 0, 'speed_kph': 0, 'odometer_km': 0, 'temperature_c': 0}}
+2026-04-08 08:14:18 | INFO | src.logging_utils | Logging initialized. Writing logs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\logs\pipeline.log
+2026-04-08 08:14:18 | INFO | src.pipeline | Pipeline started | input=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\raw\sample_telematics.jsonl output_dir=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed report=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-08 08:14:19 | INFO | src.pipeline | Loaded raw feed | records=11000 columns=['deviceId', 'ts', 'lat', 'lon', 'speed', 'odometer', 'temp', 'battery_voltage', 'pack_current']
+2026-04-08 08:14:19 | INFO | src.pipeline | Normalized columns | records=11000
+2026-04-08 08:14:19 | INFO | src.pipeline | Cleaned records | records=9999
+2026-04-08 08:14:19 | INFO | src.pipeline | Enriched records | records=9999
+2026-04-08 08:14:19 | INFO | src.pipeline | Built device summary | devices=200
+2026-04-08 08:14:19 | INFO | src.pipeline | Saved processed outputs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed
+2026-04-08 08:14:19 | INFO | src.pipeline | Saved quality report to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-08 08:14:19 | INFO | src.pipeline | Pipeline completed successfully | processed_records=9999
+2026-04-08 08:14:19 | INFO | src.logging_utils | Pipeline completed successfully
+2026-04-08 08:14:19 | INFO | src.logging_utils | Run summary: {'raw_records': 11000, 'processed_records': 9999, 'dropped_records': 1001, 'duplicate_candidates_in_raw': 0, 'devices_in_processed': 200, 'missing_values_after_cleaning': {'latitude': 0, 'longitude': 0, 'speed_kph': 0, 'odometer_km': 0, 'temperature_c': 0}}
+2026-04-08 08:31:13 | INFO | src.logging_utils | Logging initialized. Writing logs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\logs\pipeline.log
+2026-04-08 08:31:13 | INFO | src.pipeline | Pipeline started | input=data\raw\sample_telematics_messy.jsonl output_dir=data\processed report=data\processed\quality_report_messy.json
+2026-04-08 08:31:13 | INFO | src.pipeline | Loaded raw feed | records=63 columns=['deviceId', 'ts', 'lat', 'lon', 'speed', 'odometer', 'temp', 'battery_voltage', 'pack_current', 'imei', 'time', 'lng', 'speed_mps', 'temperature_f', 'extra_field']
+2026-04-08 08:31:13 | INFO | src.pipeline | Normalized columns | records=63
+2026-04-08 08:32:02 | INFO | src.logging_utils | Logging initialized. Writing logs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\logs\pipeline.log
+2026-04-08 08:32:02 | INFO | src.pipeline | Pipeline started | input=data\raw\sample_telematics_messy.jsonl output_dir=data\processed report=data\processed\quality_report_messy.json
+2026-04-08 08:32:02 | INFO | src.pipeline | Loaded raw feed | records=63 columns=['deviceId', 'ts', 'lat', 'lon', 'speed', 'odometer', 'temp', 'battery_voltage', 'pack_current', 'imei', 'time', 'lng', 'speed_mps', 'temperature_f', 'extra_field']
+2026-04-08 08:32:02 | INFO | src.pipeline | Normalized columns | records=63
+2026-04-08 08:32:02 | INFO | src.pipeline | Cleaned records | records=52
+2026-04-08 08:32:02 | INFO | src.pipeline | Enriched records | records=52
+2026-04-08 08:32:02 | INFO | src.pipeline | Built device summary | devices=52
+2026-04-08 08:32:02 | INFO | src.pipeline | Saved processed outputs to data\processed
+2026-04-08 08:32:02 | INFO | src.pipeline | Saved quality report to data\processed\quality_report_messy.json
+2026-04-08 08:32:02 | INFO | src.pipeline | Pipeline completed successfully | processed_records=52
+2026-04-08 08:32:02 | INFO | src.logging_utils | Pipeline completed successfully
+2026-04-08 08:32:02 | INFO | src.logging_utils | Run summary: {'raw_records': 63, 'processed_records': 52, 'dropped_records': 11, 'duplicate_candidates_in_raw': 0, 'devices_in_processed': 52, 'missing_values_after_cleaning': {'latitude': 1, 'longitude': 1, 'speed_kph': 4, 'odometer_km': 2, 'temperature_c': 3}}
+2026-04-08 08:32:21 | INFO | src.logging_utils | Logging initialized. Writing logs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\logs\pipeline.log
+2026-04-08 08:32:21 | INFO | src.pipeline | Pipeline started | input=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\raw\sample_telematics.jsonl output_dir=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed report=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-08 08:32:21 | INFO | src.pipeline | Loaded raw feed | records=11000 columns=['deviceId', 'ts', 'lat', 'lon', 'speed', 'odometer', 'temp', 'battery_voltage', 'pack_current']
+2026-04-08 08:32:21 | INFO | src.pipeline | Normalized columns | records=11000
+2026-04-08 08:32:21 | INFO | src.pipeline | Cleaned records | records=9999
+2026-04-08 08:32:21 | INFO | src.pipeline | Enriched records | records=9999
+2026-04-08 08:32:21 | INFO | src.pipeline | Built device summary | devices=200
+2026-04-08 08:32:22 | INFO | src.pipeline | Saved processed outputs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed
+2026-04-08 08:32:22 | INFO | src.pipeline | Saved quality report to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-08 08:32:22 | INFO | src.pipeline | Pipeline completed successfully | processed_records=9999
+2026-04-08 08:32:22 | INFO | src.logging_utils | Pipeline completed successfully
+2026-04-08 08:32:22 | INFO | src.logging_utils | Run summary: {'raw_records': 11000, 'processed_records': 9999, 'dropped_records': 1001, 'duplicate_candidates_in_raw': 0, 'devices_in_processed': 200, 'missing_values_after_cleaning': {'latitude': 0, 'longitude': 0, 'speed_kph': 0, 'odometer_km': 0, 'temperature_c': 0}}
+2026-04-08 09:50:46 | INFO | src.logging_utils | Logging initialized. Writing logs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\logs\pipeline.log
+2026-04-08 09:50:46 | INFO | src.pipeline | Pipeline started | input=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\raw\sample_telematics.jsonl output_dir=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed report=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-08 09:50:46 | INFO | src.pipeline | Loaded raw feed | records=63 columns=['deviceId', 'ts', 'lat', 'lon', 'speed', 'odometer', 'temp', 'battery_voltage', 'pack_current', 'imei', 'time', 'lng', 'speed_mps', 'temperature_f', 'extra_field']
+2026-04-08 09:50:46 | INFO | src.pipeline | Normalized columns | records=63
+2026-04-08 09:50:46 | INFO | src.pipeline | Cleaned records | records=52
+2026-04-08 09:50:46 | INFO | src.pipeline | Enriched records | records=52
+2026-04-08 09:50:46 | INFO | src.pipeline | Built device summary | devices=52
+2026-04-08 09:50:46 | INFO | src.pipeline | Saved processed outputs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed
+2026-04-08 09:50:46 | INFO | src.pipeline | Saved quality report to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-08 09:50:46 | INFO | src.pipeline | Pipeline completed successfully | processed_records=52
+2026-04-08 09:50:46 | INFO | src.logging_utils | Pipeline completed successfully
+2026-04-08 09:50:46 | INFO | src.logging_utils | Run summary: {'raw_records': 63, 'processed_records': 52, 'dropped_records': 11, 'duplicate_candidates_in_raw': 0, 'devices_in_processed': 52, 'missing_values_after_cleaning': {'latitude': 1, 'longitude': 1, 'speed_kph': 4, 'odometer_km': 2, 'temperature_c': 3}}
+2026-04-08 09:55:00 | INFO | src.logging_utils | Logging initialized. Writing logs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\logs\pipeline.log
+2026-04-08 09:55:00 | INFO | src.pipeline | Pipeline started | input=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\raw\sample_telematics.jsonl output_dir=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed report=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-08 09:55:00 | INFO | src.pipeline | Loaded raw feed | records=63 columns=['deviceId', 'ts', 'lat', 'lon', 'speed', 'odometer', 'temp', 'battery_voltage', 'pack_current']
+2026-04-08 09:55:00 | INFO | src.pipeline | Normalized columns | records=63
+2026-04-08 09:55:00 | INFO | src.pipeline | Cleaned records | records=52
+2026-04-08 09:55:00 | INFO | src.pipeline | Enriched records | records=52
+2026-04-08 09:55:00 | INFO | src.pipeline | Built device summary | devices=52
+2026-04-08 09:55:00 | INFO | src.pipeline | Saved processed outputs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed
+2026-04-08 09:55:00 | INFO | src.pipeline | Saved quality report to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-08 09:55:00 | INFO | src.pipeline | Pipeline completed successfully | processed_records=52
+2026-04-08 09:55:00 | INFO | src.logging_utils | Pipeline completed successfully
+2026-04-08 09:55:00 | INFO | src.logging_utils | Run summary: {'raw_records': 63, 'processed_records': 52, 'dropped_records': 11, 'duplicate_candidates_in_raw': 0, 'devices_in_processed': 52, 'missing_values_after_cleaning': {'latitude': 1, 'longitude': 1, 'speed_kph': 2, 'odometer_km': 2, 'temperature_c': 1}}
+2026-04-08 09:59:28 | INFO | src.logging_utils | Logging initialized. Writing logs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\logs\pipeline.log
+2026-04-08 09:59:28 | INFO | src.pipeline | Pipeline started | input=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\raw\sample_telematics.jsonl output_dir=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed report=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-08 09:59:28 | INFO | src.pipeline | Loaded raw feed | records=24 columns=['deviceId', 'ts', 'lat', 'lon', 'speed', 'odometer', 'temp', 'battery_voltage', 'pack_current']
+2026-04-08 09:59:28 | INFO | src.pipeline | Normalized columns | records=24
+2026-04-08 09:59:28 | INFO | src.pipeline | Cleaned records | records=16
+2026-04-08 09:59:28 | INFO | src.pipeline | Enriched records | records=16
+2026-04-08 09:59:28 | INFO | src.pipeline | Built device summary | devices=16
+2026-04-08 09:59:28 | INFO | src.pipeline | Saved processed outputs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed
+2026-04-08 09:59:28 | INFO | src.pipeline | Saved quality report to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-08 09:59:29 | INFO | src.pipeline | Pipeline completed successfully | processed_records=16
+2026-04-08 09:59:29 | INFO | src.logging_utils | Pipeline completed successfully
+2026-04-08 09:59:29 | INFO | src.logging_utils | Run summary: {'raw_records': 24, 'processed_records': 16, 'dropped_records': 8, 'duplicate_candidates_in_raw': 0, 'devices_in_processed': 16, 'missing_values_after_cleaning': {'latitude': 1, 'longitude': 1, 'speed_kph': 2, 'odometer_km': 2, 'temperature_c': 1}}
+2026-04-08 10:00:02 | INFO | src.logging_utils | Logging initialized. Writing logs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\logs\pipeline.log
+2026-04-08 10:00:02 | INFO | src.pipeline | Pipeline started | input=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\raw\sample_telematics.jsonl output_dir=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed report=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-08 10:00:02 | INFO | src.pipeline | Loaded raw feed | records=24 columns=['deviceId', 'ts', 'lat', 'lon', 'speed', 'odometer', 'temp', 'battery_voltage', 'pack_current']
+2026-04-08 10:00:02 | INFO | src.pipeline | Normalized columns | records=24
+2026-04-08 10:00:02 | INFO | src.pipeline | Cleaned records | records=16
+2026-04-08 10:00:02 | INFO | src.pipeline | Enriched records | records=16
+2026-04-08 10:00:02 | INFO | src.pipeline | Built device summary | devices=16
+2026-04-08 10:00:02 | INFO | src.pipeline | Saved processed outputs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed
+2026-04-08 10:00:02 | INFO | src.pipeline | Saved quality report to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-08 10:00:02 | INFO | src.pipeline | Pipeline completed successfully | processed_records=16
+2026-04-08 10:00:02 | INFO | src.logging_utils | Pipeline completed successfully
+2026-04-08 10:00:02 | INFO | src.logging_utils | Run summary: {'raw_records': 24, 'processed_records': 16, 'dropped_records': 8, 'duplicate_candidates_in_raw': 0, 'devices_in_processed': 16, 'missing_values_after_cleaning': {'latitude': 1, 'longitude': 1, 'speed_kph': 2, 'odometer_km': 2, 'temperature_c': 1}}
+2026-04-08 10:28:32 | INFO | src.logging_utils | Logging initialized. Writing logs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\logs\pipeline.log
+2026-04-08 10:28:32 | INFO | src.pipeline | Pipeline started | input=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\raw\sample_telematics.jsonl output_dir=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed report=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-08 10:28:32 | INFO | src.pipeline | Loaded raw feed | records=24 columns=['deviceId', 'ts', 'lat', 'lon', 'speed', 'odometer', 'temp', 'battery_voltage', 'pack_current']
+2026-04-08 10:28:32 | INFO | src.pipeline | Normalized columns | records=24
+2026-04-08 10:28:33 | INFO | src.pipeline | Cleaned records | records=16
+2026-04-08 10:28:33 | INFO | src.pipeline | Enriched records | records=16
+2026-04-08 10:28:33 | INFO | src.pipeline | Built device summary | devices=16
+2026-04-08 10:28:33 | INFO | src.pipeline | Saved processed outputs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed
+2026-04-08 10:28:33 | INFO | src.pipeline | Saved quality report to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-08 10:28:33 | INFO | src.pipeline | Pipeline completed successfully | processed_records=16
+2026-04-08 10:28:33 | INFO | src.logging_utils | Pipeline completed successfully
+2026-04-08 10:28:33 | INFO | src.logging_utils | Run summary: {'raw_records': 24, 'processed_records': 16, 'dropped_records': 8, 'duplicate_candidates_in_raw': 0, 'devices_in_processed': 16, 'missing_values_after_cleaning': {'latitude': 1, 'longitude': 1, 'speed_kph': 2, 'odometer_km': 2, 'temperature_c': 1}}
+2026-04-08 11:21:01 | INFO | src.logging_utils | Logging initialized. Writing logs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\logs\pipeline.log
+2026-04-08 11:21:01 | INFO | src.pipeline | Pipeline started | input=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\raw\sample_telematics.jsonl output_dir=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed report=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-08 11:21:01 | INFO | src.pipeline | Loaded raw feed | records=24 columns=['deviceId', 'ts', 'lat', 'lon', 'speed', 'odometer', 'temp', 'battery_voltage', 'pack_current']
+2026-04-08 11:21:01 | INFO | src.pipeline | Normalized columns | records=24
+2026-04-08 11:21:02 | INFO | src.pipeline | Cleaned records | records=16
+2026-04-08 11:21:02 | INFO | src.pipeline | Enriched records | records=16
+2026-04-08 11:21:02 | INFO | src.pipeline | Saved processed outputs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed
+2026-04-08 11:21:02 | INFO | src.pipeline | Saved quality report to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-08 11:21:02 | INFO | src.pipeline | Pipeline completed successfully | processed_records=16
+2026-04-08 11:21:02 | INFO | src.logging_utils | Pipeline completed successfully
+2026-04-08 11:21:02 | INFO | src.logging_utils | Run summary: {'raw_records': 24, 'processed_records': 16, 'dropped_records': 8, 'duplicate_candidates_in_raw': 0, 'devices_in_processed': 16, 'missing_values_after_cleaning': {'latitude': 1, 'longitude': 1, 'speed_kph': 2, 'odometer_km': 2, 'temperature_c': 1}}
+2026-04-08 13:44:47 | INFO | src.logging_utils | Logging initialized. Writing logs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\logs\pipeline.log
+2026-04-08 13:44:47 | INFO | src.pipeline | Pipeline started | input=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\raw\sample_telematics.jsonl output_dir=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed report=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-08 13:54:28 | INFO | src.pipeline | Loaded raw feed | records=10000000 columns=['deviceId', 'ts', 'lat', 'lon', 'speed', 'odometer', 'temp', 'battery_voltage', 'pack_current']
+2026-04-08 13:56:07 | INFO | src.pipeline | Normalized columns | records=10000000
+2026-04-08 14:01:32 | INFO | src.pipeline | Cleaned records | records=16
+2026-04-08 14:01:32 | INFO | src.pipeline | Enriched records | records=16
+2026-04-08 14:01:33 | INFO | src.pipeline | Saved processed outputs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed
+2026-04-08 14:01:33 | INFO | src.pipeline | Saved quality report to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-08 14:01:33 | INFO | src.pipeline | Pipeline completed successfully | processed_records=16
+2026-04-08 14:02:38 | INFO | src.logging_utils | Pipeline completed successfully
+2026-04-08 14:02:38 | INFO | src.logging_utils | Run summary: {'raw_records': 10000000, 'processed_records': 16, 'dropped_records': 9999984, 'duplicate_candidates_in_raw': 0, 'devices_in_processed': 16, 'missing_values_after_cleaning': {'latitude': 1, 'longitude': 1, 'speed_kph': 2, 'odometer_km': 2, 'temperature_c': 1}}
+2026-04-08 16:13:22 | INFO | src.logging_utils | Logging initialized. Writing logs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\logs\pipeline.log
+2026-04-08 16:13:22 | INFO | src.pipeline | Pipeline started | input=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\raw\sample_telematics.jsonl output_dir=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed report=C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-08 16:21:40 | INFO | src.pipeline | Loaded raw feed | records=10000000 columns=['deviceId', 'ts', 'lat', 'lon', 'speed', 'odometer', 'temp', 'battery_voltage', 'pack_current']
+2026-04-08 16:23:26 | INFO | src.pipeline | Normalized columns | records=10000000
+2026-04-08 16:29:55 | INFO | src.pipeline | Cleaned records | records=16
+2026-04-08 16:29:55 | INFO | src.pipeline | Enriched records | records=16
+2026-04-08 16:29:55 | INFO | src.pipeline | Saved processed outputs to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed
+2026-04-08 16:29:55 | INFO | src.pipeline | Saved quality report to C:\Users\lindo\Downloads\telematics-interview-prep\NewTelemetryWatch\telematics-data-pipeline\data\processed\quality_report.json
+2026-04-08 16:29:55 | INFO | src.pipeline | Pipeline completed successfully | processed_records=16
+2026-04-08 16:32:25 | INFO | src.logging_utils | Pipeline completed successfully
+2026-04-08 16:32:25 | INFO | src.logging_utils | Run summary: {'raw_records': 10000000, 'processed_records': 16, 'dropped_records': 9999984, 'duplicate_candidates_in_raw': 0, 'devices_in_processed': 16, 'missing_values_after_cleaning': {'latitude': 1, 'longitude': 1, 'speed_kph': 2, 'odometer_km': 2, 'temperature_c': 1}}
